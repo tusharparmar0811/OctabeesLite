@@ -1,0 +1,364 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>Report</title>
+    <meta name="viewport" , content="width=device-width, initial-scale=1.0,minimum-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
+    <!-- <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script> -->
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+    <script src="https://cdn.usebootstrap.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.min.css">
+    <script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/1.0.0/css/dataTables.responsive.css">
+    </link>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.19/css/dataTables.bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/fixedheader/3.1.8/css/fixedHeader.dataTables.min.css" />
+    <script type="application/javascript" src="https://polyfill.io/v3/polyfill.min.js?features=ResizeObserver"></script>
+
+</head>
+
+<body>
+    <div>
+        <section class="content ng-scope">
+            <div class="box Custombox card"
+                style="box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);border-radius:10px;padding:5px;transition: 0.3s;text-align:left;font-size: 14px;">
+                <div id="SampleReport" data-report="SBCRMReport" data-loadreport="">Loading....</div>
+            </div>
+        </section>
+    </div>
+</body>
+<script type="application/javascript">
+    var Option1 = {};
+    var CookiesFromFlutter = {};
+    var SBReportAPI;
+    var ReportId;
+    // execute inside the "flutterInAppWebViewPlatformReady" event listener
+    window.addEventListener("flutterInAppWebViewPlatformReady", function (event) {
+        window.flutter_inappwebview.callHandler('CancelLoadingHandler');
+    });
+
+    // or using a global flag variable
+    var isFlutterInAppWebViewReady = false;
+    window.addEventListener("flutterInAppWebViewPlatformReady", function (event) {
+        isFlutterInAppWebViewReady = true;
+    });
+
+    function SetCookie(Object) {
+
+        if (!Object) {
+            Object = Option1;
+        } else {
+            Option1 = Object;
+        }
+        CookiesFromFlutter.TenantId = Object.TenantId;
+        CookiesFromFlutter.UserProductLines = Object.UserProductLines;
+        CookiesFromFlutter.URL = Object.URL;
+        CookiesFromFlutter.token = Object.token;
+        CookiesFromFlutter.UserRole = Object.UserRole;
+        CookiesFromFlutter.BranchId = Object.BranchId;
+        CookiesFromFlutter.UserId = Object.UserId;
+        CookiesFromFlutter.TimezoneId = Object.TimezoneId;
+        CookiesFromFlutter.basicInfoId = Object.basicInfoId;
+        CookiesFromFlutter.ProjectCOId = Object.ProjectCOId;
+        CookiesFromFlutter.ReportId = Object.ReportId;
+        CookiesFromFlutter.TenantCode = Object.TenantCode;
+        $('#SampleReport').attr("data-loadreport", ReportId);
+        $('#SampleReport').attr("data-project", Object.TenantCode);
+        var link = Object.URL + 'BI/js/SBCRMReport';
+        var bilink = Object.URL + 'BI/';
+        if (Object.TenantCode == 'jay') {
+            link = 'http://192.168.29.125:8080/js/SBCRMReport';
+            bilink = 'http://192.168.29.125:8080/';
+        }
+        var my_awesome_script = document.createElement('script');
+        my_awesome_script.setAttribute('src', link);
+        document.head.appendChild(my_awesome_script);
+        // var scriptLink = [
+        //     "App/Plugins/bootstrap/js/bootstrap.min.js",
+        // ];
+        // for (let i = 0; i < scriptLink.length; i++) {
+        //     var my_awesome_script = document.createElement('script');
+        //     my_awesome_script.setAttribute('src', Object.URL + scriptLink[i]);
+        //     document.head.appendChild(my_awesome_script);
+        // }
+        var scriptLink = [
+            "plugins/Chart/Chart.min.js",
+            "plugins/Chart/ChartUtils.js",
+            "plugins/jquery-knob/dist/jquery.knob.min.js",
+            'plugins/adminlte/js/adminlte.js'
+        ];
+        for (let i = 0; i < scriptLink.length; i++) {
+            var my_awesome_script = document.createElement('script');
+            my_awesome_script.setAttribute('src', bilink + scriptLink[i]);
+            document.head.appendChild(my_awesome_script);
+        }
+
+        localStorage.setItem("TenantId", Object.TenantId);
+        localStorage.setItem("TenantCode", Object.TenantCode);
+        localStorage.setItem("token", Object.token);
+        localStorage.setItem("UserRole", Object.UserRole);
+        localStorage.setItem("UserProductLines", Object.UserProductLines);
+        localStorage.setItem("URL", Object.URL);
+        localStorage.setItem("TenantBIURL", Object.TenantBIURL);
+        var list = [
+            'App/Plugins/bootstrap/css/bootstrap-datepicker.min.css',
+            'App/Plugins/OrgChart/css/jquery.orgchart.css',
+            'Content/MinifiedCss/Layout.min.css',
+            'App/Theme/dist/css/AdminLTE.min.css',
+            'Content/NewTheme.css',
+        ];
+        for (let i = 0; i < list.length; i++) {
+            var link1 = document.createElement('link');
+            link1.rel = 'stylesheet'
+            link1.type = 'text/css';
+            link1.href = Object.URL + list[i];
+            document.head.appendChild(link1);
+        }
+    }
+    function generateReport(ReportId) {
+        $('#SampleReport').attr("data-loadreport", ReportId);
+
+        var js2 = setInterval(function () {
+            if (SBReportAPI) {
+                var js3 = setInterval(function () {
+                    if (CookiesFromFlutter) {
+
+                        var Options = {
+                            filters: {
+                                "DateFilterName": "MONTH",
+                                "DateFilterValue": "6",
+                                "BranchId": CookiesFromFlutter.BranchId,
+                                "OrderId": CookiesFromFlutter.basicInfoId,
+                                "TenantId": CookiesFromFlutter.TenantId,
+                                "UserId": CookiesFromFlutter.UserId,
+                                "ProjectCOId": Object.ProjectCOId
+                            }
+                        };
+                    }
+                    clearInterval(js3);
+                    $(document).ready(function () {
+                        var js1 = setInterval(function () {
+                            if ($(".SearchReportFilter").length > 0) {
+                                $(".SearchReportFilter").closest('.col-md-2').addClass("col-xs-12")
+                                $(".SearchReportFilter").closest(".col-xs-12").removeAttr('style');
+                                $(".SearchReportFilter").closest(".col-xs-12").find(".col-md-6").removeAttr('style');
+                                clearInterval(js1);
+                            }
+                        }, 5);
+                    });
+                    $(document).ready(function () {
+                        var sbcrmrptcomponentcontainer = setInterval(function () {
+                            if ($(".sbcrmrptcomponentcontainer").length > 0) {
+                                if ($(".sbcrmrptcomponentcontainer").children().length > 0) {
+                                    if (isFlutterInAppWebViewReady) {
+                                        window.flutter_inappwebview.callHandler('CancelLoadingHandler');
+                                    }
+                                    clearInterval(sbcrmrptcomponentcontainer);
+                                }
+                            }
+                        }, 5);
+                    });
+                    SBReportAPI.Generate(Options);
+                    var js11 = setInterval(function () {
+                        if ($('[class*="fixedHeader"]') && $('[class*="fixedHeader"]').length > 0) {
+                            $('[class*="fixedHeader"]').remove();
+                        }
+                    }, 500);
+                }, 5);
+                clearInterval(js2);
+            }
+        }, 5);
+    }
+
+</script>
+<style>
+    body {
+        background-color: #E8EAF6 !important;
+    }
+
+    .Scroll .dataTables_wrapper {
+        overflow: auto !important;
+    }
+
+    .dataTables_wrapper {
+        z-index: 10 !important;
+        position: relative !important;
+    }
+
+    div[id*='chartbox'] {
+        z-index: 9999 !important;
+        position: relative !important;
+    }
+
+    div[id*='counterbox'] {
+        z-index: 10 !important;
+        position: relative !important;
+    }
+
+    .box-header {
+        position: relative !important;
+        z-index: 10 !important;
+    }
+
+    table[id*='dataTable'] {
+        z-index: 100 !important;
+        position: relative;
+    }
+
+    .small-box .icon {
+        display: block !important;
+        font-size: 80px !important;
+    }
+
+    .fade.in {
+        backdrop-filter: blur(1px) !important;
+    }
+
+    .dropdown-menu {
+        background-color: lightblue !important;
+    }
+
+    .fixedHeader-floating {
+        /* color: red;
+        background-color: green;
+        z-index: 1000 !important; */
+        display: none;
+    }
+
+    .bg-green {
+        background-color: white !important;
+        color: #00a65a !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-green .fa {
+        color: #00a65a !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-green p {
+        font-weight: 600 !important;
+    }
+
+    .bg-green .ion {
+        color: #00a65a !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-blue {
+        background-color: white !important;
+        color: #0073b7 !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-blue .fa {
+        color: #0073b7 !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-blue p {
+        font-weight: 600 !important;
+    }
+
+    .bg-blue .ion {
+        color: #0073b7 !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-orange {
+        background-color: white !important;
+        color: #ff851b !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-orange .fa {
+        color: #ff851b !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-orange p {
+        font-weight: 600 !important;
+    }
+
+    .bg-yellow {
+        background-color: white !important;
+        color: orange !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-yellow .fa {
+        color: orange !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-yellow .ion {
+        color: orange !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-yellow p {
+        font-weight: 600 !important;
+    }
+
+    .bg-aqua {
+        background-color: white !important;
+        color: aqua !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-aqua .fa {
+        color: aqua !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-aqua p {
+        font-weight: 600 !important;
+    }
+
+
+    .bg-red {
+        background-color: white !important;
+        color: red !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-red .fa {
+        color: red !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-red p {
+        font-weight: 600 !important;
+    }
+
+
+    .bg-purple {
+        background-color: white !important;
+        color: purple !important;
+        border-bottom: 2px solid !important;
+        border-radius: 10px !important;
+    }
+
+    .bg-purple .fa {
+        color: purple !important;
+        opacity: 0.2 !important;
+    }
+
+    .bg-purple p {
+        font-weight: 600 !important;
+    }
+
+    .btnExportDataforReport {
+        display: none !important;
+    }
+</style>
+
+</html>

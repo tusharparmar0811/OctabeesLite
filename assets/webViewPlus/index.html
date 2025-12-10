@@ -1,0 +1,474 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <meta name="viewport" , content="width=device-width, initial-scale=1.0,minimum-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+    <script src="https://cdn.usebootstrap.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.min.css">
+    <script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/1.0.0/css/dataTables.responsive.css">
+    </link>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.19/css/dataTables.bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/fixedheader/3.1.8/css/fixedHeader.dataTables.min.css" />
+    <script type="application/javascript" src="https://polyfill.io/v3/polyfill.min.js?features=ResizeObserver"></script>
+
+</head>
+
+<body>
+
+    <div class="row justify-content-center content-wrapper ContentScollableClass">
+        <div class="col-md-4 col-sm-4 col-lg-4">
+            <div class="col-md-12">
+
+                <div class="form-group">
+                    <label class="control-label" style="margin-top:15px">Time Period</label>
+                    <select class="form-control" name="Day" id="TimePeriod" style="min-height:40px;width:100%;"
+                        onchange="getReports()">
+                        <option value="1|Day">Last 1 Day</option>
+                        <option value="7|Day">Last 7 Days</option>
+                        <option value="15|Day">Last 15 Days</option>
+                        <option value="1|Month">Last 1 Month</option>
+                        <option value="3|Month">Last 3 Month</option>
+                        <option value="6|Month">Last 6 Month</option>
+                        <option value="1|Year">Last 1 Year</option>
+                        <option value="2|Year">Last 2 Year</option>
+                        <option value="1|FinancialYear">Financial Year</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-4 col-lg-4">
+            <div class="col-md-12">
+
+                <div class="form-group">
+                    <label class="control-label" style="margin-top:15px">Product Line</label>
+                    <select class="form-control" name="Product" id="ddlProductLine" style="min-height:40px;width:100%;"
+                        onchange="getReports()">
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4 col-lg-4" id='ddReport'>
+            <div class="col-md-12">
+
+                <div class="form-group">
+                    <label class="control-label" style="margin-top:15px">DashBoard</label>
+                    <select class="form-control" name="Product" id="Report" style="min-height:40px;width:100%;"
+                        onchange="getReports()"></select>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-12 dashboard">
+            <div class="Scroll" id="ddJSReport">
+                <div id="SampleReport" [attr.data-project]="Test" data-project="Test">
+                    Loading....</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+<script type="application/javascript">
+    var Option1 = {};
+    var google = {};
+    var CookiesFromFlutter = {};
+    var SBReportAPI;
+    var IsAllDropdownSet = false;
+
+    function setProjectReportDashboard(res, callback) {
+        if (res) {
+            $("#Report").find('option').remove();
+            $("#SampleReport").attr("data-loadreport", res[0].DataReportName);
+            $.each(res, function (key, value) {
+                $("#Report").append(`<option value="${value.DataReportId}"> ${value.ReportName} </option>`);
+            });
+        } else {
+            $("#ddJSReport").removeClass("hide");
+            $("#ddReport").addClass("hide");
+        }
+        if (callback) {
+            callback();
+        }
+    }
+    function GetProjectReportDashboard(callback) {
+        var DashboardReportViewModel = {};
+        UserRoles = JSON.parse(localStorage.getItem("UserRole"));
+        DashboardReportViewModel.UserRole = UserRoles.join(',');
+        $.ajax({
+            type: "POST",
+            url: CookiesFromFlutter.URL + "api/Dashboard/GetProjectReportDashboard/",
+            data: JSON.stringify(DashboardReportViewModel),
+            dataType: "json",
+            contentType: "application/json; charset=utf-8",
+            headers: {
+                "Content-Type": "application/json; charset=utf-8",
+                "Authorization": "Bearer " + CookiesFromFlutter.token,
+                "TenantId": CookiesFromFlutter.TenantId,
+                "TimezoneId": CookiesFromFlutter.TimezoneId,
+            },
+            success: function (res) {
+                // $("#ddJSReport").addClass("hide");
+                // $("#ddReport").removeClass("hide");
+                $("#Report").find('option').remove();
+                $("#SampleReport").attr("data-loadreport", res[0].DataReportName);
+                $.each(res, function (key, value) {
+                    $("#Report").append(`<option value="${value.DataReportId}"> ${value.ReportName} </option>`);
+                });
+                if (callback) {
+                    callback();
+                }
+            }, error: function (xhr, ajaxOptions, thrownError) {
+                $("#ddJSReport").removeClass("hide");
+                $("#ddReport").addClass("hide");
+                if (callback) {
+                    callback();
+                }
+            }
+        });
+    }
+
+    function getReports() {
+        if ($(".fixedHeader-locked").length > 0) {
+            $(".fixedHeader-locked").remove();
+        }
+
+        var str = $("#TimePeriod").val();
+        var TimePeriods = str.split("|");
+        var ProductLine = $("#ddlProductLine").val();
+        if (!ProductLine) {
+            ProductLine = null;
+        }
+        var Options = {
+            filters: {
+                "DateFilterName": TimePeriods[1],
+                "DateFilterValue": TimePeriods[0],
+                "ProductLine": ProductLine,
+                "BranchId": CookiesFromFlutter.BranchId,
+                "TenantId": CookiesFromFlutter.TenantId,
+                "UserId": CookiesFromFlutter.UserId
+            }
+        };
+        var js1 = setInterval(function () {
+            if (SBReportAPI) {
+                $("#SampleReport").attr("data-project", CookiesFromFlutter.TenantCode);
+                $("#SampleReport").attr("data-loadreport", $("#Report").val());
+                $("#SampleReport").attr("data-report", "SBCRMReport");
+                clearInterval(js1);
+                SBReportAPI.Generate(Options);
+            }
+        }, 5);
+        var js11 = setInterval(function () {
+            if ($('[class*="fixedHeader"]') && $('[class*="fixedHeader"]').length > 0) {
+                $('[class*="fixedHeader"]').remove();
+            }
+        }, 500);
+        // window['SBReportAPI']['Generate'](Options);
+    }
+    function SetProductLine() {
+        if (CookiesFromFlutter) {
+            if (CookiesFromFlutter.UserProductLines) {
+                var Productlines = JSON.parse(CookiesFromFlutter.UserProductLines);
+                $("#ddlProductLine").find('option').remove();
+                $("#ddlProductLine").append(`<option value=""> -- Select ProductLine -- </option>`);
+                Productlines.forEach(element => {
+
+                    $("#ddlProductLine").append(`<option value="${element.Id}"> ${element.Name} </option>`);
+                });
+            }
+        }
+    }
+
+    function SetCookie(Object) {
+        if (!Object) {
+            Object = Option1;
+        } else {
+            Option1 = Object;
+        }
+        var callOnce = true;
+        var link = Object.URL + 'BI/js/SBCRMReport';
+        var bilink = Object.URL + 'BI/';
+        if (Object.TenantCode == 'jay') {
+            link = 'http://192.168.29.125:8080/js/SBCRMReport';
+            bilink = 'http://192.168.29.125:8080';
+        }
+        var my_awesome_script = document.createElement('script');
+        my_awesome_script.setAttribute('src', link);
+        document.head.appendChild(my_awesome_script);
+        localStorage.setItem("TenantId", Object.TenantId);
+        localStorage.setItem("TenantCode", Object.TenantCode);
+        localStorage.setItem("token", Object.token);
+        localStorage.setItem("UserRole", Object.UserRole);
+        localStorage.setItem("UserProductLines", Object.UserProductLines);
+        localStorage.setItem("URL", Object.URL);
+        localStorage.setItem("TenantBIURL", Object.TenantBIURL);
+        CookiesFromFlutter.TenantId = Object.TenantId;
+        CookiesFromFlutter.UserProductLines = Object.UserProductLines;
+        CookiesFromFlutter.ReportDashboardList = Object.ReportDashboardList;
+        CookiesFromFlutter.URL = Object.URL;
+        CookiesFromFlutter.token = Object.token;
+        CookiesFromFlutter.UserRole = Object.UserRole;
+        CookiesFromFlutter.BranchId = Object.BranchId;
+        CookiesFromFlutter.UserId = Object.UserId;
+        CookiesFromFlutter.TimezoneId = Object.TimezoneId;
+        CookiesFromFlutter.TenantCode = Object.TenantCode;
+        if (Object.TenantCode.toLowerCase() == 'redington' || Object.TenantCode.toLowerCase() == 'photovoltaic' || Object.TenantCode.toLowerCase() == 'jakson' || Object.TenantCode.toLowerCase() == 'crmtest') {
+            $("#TimePeriod").val("1|FinancialYear");
+        }
+        else {
+            $("#TimePeriod").val("1|Month");
+        }
+        SetProductLine();
+        setProjectReportDashboard(Object.ReportDashboardList, function () {
+            var js1 = setInterval(function () {
+                if ($("#Report option").length > 0) {
+                    $("#Report option:eq(0)").attr('selected', 'selected');
+                }
+                if ($("#ddlProductLine option").length > 0) {
+                    $("#ddlProductLine option:eq(0)").attr('selected', 'selected');
+                }
+                if ($("#Report").val() && $("#TimePeriod").val()) {
+
+                    clearInterval(js1);
+                    IsAllDropdownSet = true
+                }
+            }, 5);
+            var jsstab = setInterval(function () {
+                if (IsAllDropdownSet) {
+                    IsAllDropdownSet = false;
+                    clearInterval(jsstab);
+                    var list = [];
+                    var obj = {
+                        "Type": "link",
+                        "url": 'Content/MinifiedCss/Layout.min.css',
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "script",
+                        "url": "plugins/Chart/Chart.min.js",
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "script",
+                        "url": "plugins/Chart/ChartUtils.js",
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "script",
+                        "url": "plugins/jquery-knob/dist/jquery.knob.min.js",
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "script",
+                        "url": 'plugins/adminlte/js/adminlte.js'
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "link",
+                        "url": 'App/Theme/dist/css/AdminLTE.min.css',
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "link",
+                        "url": 'Content/NewTheme.css',
+                    }
+                    list.push(obj);
+                    obj = {
+                        "Type": "link",
+                        "url": 'App/Plugins/OrgChart/css/jquery.orgchart.css',
+                    }
+                    for (let i = 0; i < list.length; i++) {
+                        if (list[i]["Type"] == 'link') {
+                            var link = document.createElement('link');
+                            link.rel = 'stylesheet'
+                            link.type = 'text/css';
+                            link.href = Object.URL + list[i]["url"];
+                            if (document.head) {
+                                document.head.appendChild(link);
+                            }
+                        } else if (list[i]["Type"] == 'script') {
+                            var my_awesome_script = document.createElement('script');
+                            my_awesome_script.setAttribute('src', bilink + list[i]["url"]);
+                            if (document.head) {
+                                document.head.appendChild(my_awesome_script);
+                            }
+                        }
+                    }
+
+
+
+                    getReports();
+                    // var cookies = window.inAppWebView.getCookies();
+                    // document.cookie = cookies;
+                }
+            }, 5);
+        });
+
+    }
+
+</script>
+<style>
+    body {
+        background-color: #E8EAF6 !important;
+        object-fit: scale-down;
+    }
+
+    .btnExportDataforReport {
+        display: none !important;
+    }
+
+    .dataTables_wrapper {
+        z-index: 10 !important;
+        position: relative !important;
+    }
+
+    div[id*='chartbox'] {
+        z-index: 9999 !important;
+        position: relative !important;
+    }
+
+    div[id*='counterbox'] {
+        z-index: 10 !important;
+        position: relative !important;
+    }
+
+    .box-header {
+        position: relative !important;
+        z-index: 10 !important;
+    }
+
+    table[id*='dataTable'] {
+        z-index: 100 !important;
+        position: relative;
+    }
+
+    .small-box .icon {
+        display: block !important;
+        font-size: 80px !important;
+
+    }
+
+    .fixedHeader-floating {
+        /* color: red;
+        background-color: green;
+        z-index: 1000 !important; */
+        display: none;
+    }
+
+    /* .pagination {
+        display: inline-block !important;
+        padding-left: 0 !important;
+        margin: 20px 0 !important;
+        border-radius: 4px !important;
+    }
+
+    .pagination>li {
+        display: inline !important;
+    }
+
+    .pagination>li>a,
+    .pagination>li>span {
+        position: relative !important;
+        float: left !important;
+        padding: 6px 12px !important;
+        margin-left: -1px !important;
+        line-height: 1.42857143 !important;
+        color: #337ab7 !important;
+        text-decoration: none !important;
+        background-color: #fff !important;
+        border: 1px solid #ddd !important;
+    }
+
+    .pagination>li:first-child>a,
+    .pagination>li:first-child>span {
+        margin-left: 0 !important;
+        border-top-left-radius: 4px !important;
+        border-bottom-left-radius: 4px !important;
+    }
+
+    .pagination>li:last-child>a,
+    .pagination>li:last-child>span {
+        border-top-right-radius: 4px !important;
+        border-bottom-right-radius: 4px !important;
+    }
+
+    .pagination>li>a:focus,
+    .pagination>li>a:hover,
+    .pagination>li>span:focus,
+    .pagination>li>span:hover {
+        z-index: 2 !important;
+        color: #23527c !important;
+        background-color: #eee !important;
+        border-color: #ddd !important;
+    }
+
+    .pagination>.active>a,
+    .pagination>.active>a:focus,
+    .pagination>.active>a:hover,
+    .pagination>.active>span,
+    .pagination>.active>span:focus,
+    .pagination>.active>span:hover {
+        z-index: 3 !important;
+        color: #fff !important;
+        cursor: default !important;
+        background-color: #337ab7 !important;
+        border-color: #337ab7 !important;
+    }
+
+    .pagination>.disabled>a,
+    .pagination>.disabled>a:focus,
+    .pagination>.disabled>a:hover,
+    .pagination>.disabled>span,
+    .pagination>.disabled>span:focus,
+    .pagination>.disabled>span:hover {
+        color: #777 !important;
+        cursor: not-allowed !important;
+        background-color: #fff !important;
+        border-color: #ddd !important;
+    }
+
+    .pagination-lg>li>a,
+    .pagination-lg>li>span {
+        padding: 10px 16px !important;
+        font-size: 18px !important;
+        line-height: 1.3333333 !important;
+    }
+
+    .pagination-lg>li:first-child>a,
+    .pagination-lg>li:first-child>span {
+        border-top-left-radius: 6px !important;
+        border-bottom-left-radius: 6px !important;
+    }
+
+    .pagination-lg>li:last-child>a,
+    .pagination-lg>li:last-child>span {
+        border-top-right-radius: 6px !important;
+        border-bottom-right-radius: 6px !important;
+    }
+
+    .pagination-sm>li>a,
+    .pagination-sm>li>span {
+        padding: 5px 10px !important;
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+    }
+
+    .pagination-sm>li:first-child>a,
+    .pagination-sm>li:first-child>span {
+        border-top-left-radius: 3px !important;
+        border-bottom-left-radius: 3px !important;
+    }
+
+    .pagination-sm>li:last-child>a,
+    .pagination-sm>li:last-child>span {
+        border-top-right-radius: 3px !important;
+        border-bottom-right-radius: 3px !important;
+    } */
+</style>
+
+</html>

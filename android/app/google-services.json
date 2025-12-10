@@ -1,0 +1,2819 @@
+{
+  "project_info": {
+    "project_number": "1026618492490",
+    "firebase_url": "https://octaapp-98279.firebaseio.com",
+    "project_id": "octaapp-98279",
+    "storage_bucket": "octaapp-98279.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:656e4decc5ad04fd8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.ANKSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:0f5934711db94fc88f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.AVOEnergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:d77748df407509ed",
+        "android_client_info": {
+          "package_name": "com.octabees.AcvaSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:623eb5ae693f6b498f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.AdityaGreen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:c9159ecf3c69ee5c8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Amogeo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:4267e2c5d647a48d8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.AmpleSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:76b5193d1d69759e8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Autonic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:3329a32d766403338f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.AvavaSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:dff9c1d8f5de65e58f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.BSRE"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:a56222abdfc5ba668f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Boundless"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:8876f10c25c98a4e8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.BrightSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:c4dd8c9d589612518f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.ChirayuPower"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:e8cbe8334b9b65cb",
+        "android_client_info": {
+          "package_name": "com.octabees.DashmeshSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:72f8c4dd2ddbfb65",
+        "android_client_info": {
+          "package_name": "com.octabees.DimanSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:6785dc1238e53b9e",
+        "android_client_info": {
+          "package_name": "com.octabees.Dinkar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:7fb7c4dc564b50b88f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Dwija"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:3364fe156b9d6f4f8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Eagle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:68551a8f283745b48f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Efforts"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:45b01969380233048f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.EkamEnergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:fb6ea80c4b9822018f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.EnergyMarketers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:03bcc2c673b4eecd8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Environomics"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:f75af5bc0c92facf",
+        "android_client_info": {
+          "package_name": "com.octabees.EuroPremium"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:bd28d6ab228f7c898f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.FlameSolren"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:58f28e64ee7b16448f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Gewis"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:acfd318aa5393ab9",
+        "android_client_info": {
+          "package_name": "com.octabees.Grace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:a0c35bf60e069d538f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.InSolare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:bc1131add45f22b08f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.JainGranite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:2c84f3f43f0e53388f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Jangid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:a9b417c783b624fa8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.KWH"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:220d7b94486507b4",
+        "android_client_info": {
+          "package_name": "com.octabees.Kreatenergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:6b72381a8b3ad52c8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Kunthu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:54e63d3eeeec8f7a8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.LaxmiAgency"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:5f8d3679d7602e9b8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.LumeSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:65ae0373f9a2d44e8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.LuminoJupiter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:1db2d1632cf43aab8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.MechAir"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:8ad606122e8eea2f8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.NakodaSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:81a36197de30faf98f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Obelisk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:7bce66b2a85109a78f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.OctaBeesLite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:0d876d204657dd69",
+        "android_client_info": {
+          "package_name": "com.octabees.OctaBeesapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:33e7488098a0618e8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.PNAutomation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:9dffa751f09ec6b8",
+        "android_client_info": {
+          "package_name": "com.octabees.PacificSolargy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:7fb251cc00d09509",
+        "android_client_info": {
+          "package_name": "com.octabees.Photovoltatic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:a69bfd76a976fb818f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.PowerTrac"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:7cefcf0fcce2f6598f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Powertrac"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:b0061c3e4b00ba56",
+        "android_client_info": {
+          "package_name": "com.octabees.Prozeal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:222af65aeedb67a08f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.RBPEnergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:34efd91ad9c62eb7",
+        "android_client_info": {
+          "package_name": "com.octabees.RE360"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:bd65895ad5912d33",
+        "android_client_info": {
+          "package_name": "com.octabees.Raichura"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:ee5e1751c10ee77c",
+        "android_client_info": {
+          "package_name": "com.octabees.Raijin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:2c7ad9889290ce558f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Ranergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:37dc9a744acd80e18f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.SaicabTech"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:585f8ecfbbfd03d78f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Shashwat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:e68db0008056975c",
+        "android_client_info": {
+          "package_name": "com.octabees.Solar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:75e62f65c38aa37f8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Solex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:d2509f7e354d39e58f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Solife"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:6b3246ac35fd7c1b",
+        "android_client_info": {
+          "package_name": "com.octabees.SunFreeEnergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:bf6ed517653373d98f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.SunPower"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:06eb86b0fece0377",
+        "android_client_info": {
+          "package_name": "com.octabees.Sunovative"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:958013562e97d0ab8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Sunsine"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:646e039a5f787cf38f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.UGES"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:95d186f27ddf69ed8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.UREnergy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:de115f57752068d2",
+        "android_client_info": {
+          "package_name": "com.octabees.VRG"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:130f642d23e40ea5",
+        "android_client_info": {
+          "package_name": "com.octabees.Vertex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:277419f49db55364",
+        "android_client_info": {
+          "package_name": "com.octabees.Vibensol"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:eab426e44153f09a8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.WardWizard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:2caca4af4b9d47ca8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.WoltSolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:9d16cd990a895f40",
+        "android_client_info": {
+          "package_name": "com.octabees.YellowFellow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:075efda3da7d2f6b8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.Zodiac"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:06fe6e41d95cce3d8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.ananyurja"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:55b4d0029b5ace398f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.jaingranite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:c45f09f9398dfc698f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.jakson"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:45e248e721ec4b278f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.jjpvsolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:2cd37fac55e978e78f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.knights"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:0adac5a91d97a9648f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.naviyatech"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:17dad14cbb937eaf",
+        "android_client_info": {
+          "package_name": "com.octabees.octaapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:95c3711124d4facf8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.sanelite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:9857cc2e45843dde8f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.solarium"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026618492490:android:73215b44cd5c02028f48b3",
+        "android_client_info": {
+          "package_name": "com.octabees.vsolar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVFNikOn2WJ_1kv7MZqwlB7sTTGRNE4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026618492490-k6h1og5328lpbsur3aqq166k4jiefuih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1026618492490-2hh7vjmqg1u1rj1ninvgtaja029g4c67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.octabees.octabeeslite"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

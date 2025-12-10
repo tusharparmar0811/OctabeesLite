@@ -1,0 +1,7 @@
+{
+    "cmake.configureOnOpen": false,
+    "dart.previewFlutterUiGuides": true,
+    "dart.previewFlutterUiGuidesCustomTracking": true,
+    "dart.hotReloadOnSave": "all",
+    "dart.flutterHotReloadOnSave": "all"
+}
